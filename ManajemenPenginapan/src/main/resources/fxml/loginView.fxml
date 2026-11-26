@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/27.0.1.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <AnchorPane layoutX="2.0" layoutY="26.0" prefHeight="750.0" prefWidth="1200.0" style="-fx-background-color: #101B3B;">
+         <children>
+            <Label layoutX="106.0" layoutY="225.0" prefHeight="29.0" prefWidth="167.0" style="-fx-font-size: 25px; -fx-text-fill: #7C897E; -fx-font-family: &quot;Arial&quot;;" text="Username " textFill="WHITE" />
+            <TextField layoutX="106.0" layoutY="264.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="71.0" prefWidth="632.0" promptText="masukan username anda" style="-fx-background-color: #FFFFFF; -fx-background-radius: 8px; -fx-border-color: #263CFF; -fx-border-radius: 8px; -fx-border-width: 1px; -fx-font-size: 16px; -fx-text-fill: #29413F; -fx-prompt-text-fill: #A0A0A0; -fx-padding: 0 18px;" />
+            <Label layoutX="106.0" layoutY="360.0" prefHeight="35.0" prefWidth="200.0" style="-fx-font-size: 25px; -fx-text-fill: #7C897E; -fx-font-family: &quot;Arial&quot;;" text="Password" textFill="WHITE" />
+            <PasswordField layoutX="106.0" layoutY="398.0" prefHeight="71.0" prefWidth="632.0" promptText="masukan password anda" style="-fx-background-color: #FFFFFF; -fx-background-radius: 8px; -fx-border-color: #263CF; -fx-border-radius: 8px; -fx-border-width: 1px; -fx-font-size: 16px; -fx-text-fill: #29413F; -fx-prompt-text-fil: #29413F; -fx-padding: 0 18px;" />
+            <Label layoutX="104.0" layoutY="90.0" prefHeight="40.0" prefWidth="300.0" style="-fx-font-size: 30px; -fx-text-fill: #7C897E; -fx-font-family: Arial;" text="Haqau's Stay" />
+            <Label layoutX="104.0" layoutY="130.0" prefHeight="40.0" prefWidth="374.0" style="-fx-font-size: 27px; -fx-text-fill: #FFF0BF; -fx-font-family: Arial; -fx-font-weigh: bold;" text="SELAMAT DATANG KEMBALI" />
+            <Button layoutX="106.0" layoutY="528.0" mnemonicParsing="false" prefHeight="65.0" prefWidth="632.0" style="-fx-background-color: #FFF0BF; -fx-background-radius: 8px; -fx-text-fill: #14234B; -fx-font-size: 22px; -fx-font-family: Arial; -fx-cursor: hand;" text="Login    →">
+               <font>
+                  <Font size="24.0" />
+               </font>
+            </Button>
+         </children></AnchorPane>
+   </children>
+</AnchorPane>
