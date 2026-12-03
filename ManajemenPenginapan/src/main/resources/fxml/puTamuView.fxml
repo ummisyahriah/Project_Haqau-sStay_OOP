@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      prefWidth="520.0"
+      spacing="13.0"
+      style="-fx-background-color: #FFF8E3; -fx-background-radius: 18;">
+
+    <padding>
+        <Insets top="28" right="32" bottom="28" left="32"/>
+    </padding>
+
+    <Label text="Tambah Tamu"
+           style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #101B3B;"/>
+
+    <Label text="Masukkan informasi data tamu"
+           style="-fx-font-size: 13px; -fx-text-fill: #888888;"/>
+
+    <Label text="ID Tamu"
+           style="-fx-font-size: 13px; -fx-text-fill: #101B3B;"/>
+
+    <TextField fx:id="idField"
+               promptText="ID dibuat otomatis"
+               editable="false"
+               prefHeight="38"
+               style="-fx-background-color: #F3EBD4; -fx-background-radius: 8;"/>
+
+    <Label text="Nama Tamu"
+           style="-fx-font-size: 13px; -fx-text-fill: #101B3B;"/>
+
+    <TextField fx:id="namaField"
+               promptText="Masukkan nama tamu"
+               prefHeight="38"
+               style="-fx-background-radius: 8;"/>
+
+    <Label text="Nomor HP"
+           style="-fx-font-size: 13px; -fx-text-fill: #101B3B;"/>
+
+    <TextField fx:id="nomorHpField"
+               promptText="Masukkan nomor HP"
+               prefHeight="38"
+               style="-fx-background-radius: 8;"/>
+
+    <Label text="Alamat"
+           style="-fx-font-size: 13px; -fx-text-fill: #101B3B;"/>
+
+    <TextField fx:id="alamatField"
+               promptText="Masukkan alamat tamu"
+               prefHeight="38"
+               style="-fx-background-radius: 8;"/>
+
+    <HBox alignment="CENTER_RIGHT" spacing="12">
+        <padding>
+            <Insets top="15"/>
+        </padding>
+
+        <Button text="Batal"
+                prefWidth="100"
+                prefHeight="38"
+                style="-fx-background-color: transparent; -fx-border-color: #101B3B; -fx-border-radius: 8; -fx-text-fill: #101B3B;"/>
+
+        <Button text="Simpan"
+                prefWidth="110"
+                prefHeight="38"
+                style="-fx-background-color: #101B3B; -fx-background-radius: 8; -fx-text-fill: #FFF0BF; -fx-font-weight: bold;"/>
+    </HBox>
+
+</VBox>

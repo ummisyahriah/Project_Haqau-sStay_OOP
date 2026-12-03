@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.Region?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.manajemenpenginapan.controller.tamuController"
+            prefWidth="1440.0"
+            prefHeight="900.0"
+            style="-fx-background-color: #FFF0BF;">
+
+    <!-- SIDEBAR -->
+    <left>
+        <VBox prefWidth="360.0"
+              spacing="0"
+              style="-fx-background-color: #101B3B;">
+
+            <padding>
+                <Insets top="65" right="22" bottom="25" left="22"/>
+            </padding>
+
+            <VBox spacing="5">
+                <Label text="🚪 Haqau’s Stay"
+                       style="-fx-font-size: 38px; -fx-font-weight: bold; -fx-text-fill: #FFF0BF;"/>
+
+                <Label text="ADMINISTRASI PENGINAPAN"
+                       style="-fx-font-size: 16px; -fx-text-fill: #8C96AA;"/>
+            </VBox>
+
+            <AnchorPane prefHeight="2"
+            style="-fx-background-color: #FFF0BF;">
+                    <VBox.margin>
+                    <Insets top="0" right="8" bottom="30" left="0"/>
+                    </VBox.margin>
+            </AnchorPane>
+
+            <Label text="MENU UTAMA"
+                   style="-fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #8C96AA;">
+                <VBox.margin>
+                    <Insets bottom="20"/>
+                </VBox.margin>
+            </Label>
+
+            <Button text="▦   Dashboard"
+                    prefHeight="58"
+                    maxWidth="Infinity"
+                    alignment="CENTER_LEFT"
+                    style="-fx-background-color: transparent; -fx-text-fill: #FFF0BF; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+            <Button text="♙   Pengguna"
+                    prefHeight="58"
+                    maxWidth="Infinity"
+                    alignment="CENTER_LEFT"
+                    style="-fx-background-color: transparent; -fx-text-fill: #FFF0BF; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+            <Button text="▱   Kelola Kamar"
+                    prefHeight="58"
+                    maxWidth="Infinity"
+                    alignment="CENTER_LEFT"
+                    style="-fx-background-color: transparent; -fx-text-fill: #FFF0BF; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+            <Button text="♙   Kelola Tamu"
+                    prefHeight="70"
+                    maxWidth="Infinity"
+                    alignment="CENTER_LEFT"
+                    style="-fx-background-color: #FFF0BF; -fx-background-radius: 16; -fx-text-fill: #101B3B; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+            <Button text="☷   Reservasi"
+                    prefHeight="58"
+                    maxWidth="Infinity"
+                    alignment="CENTER_LEFT"
+                    style="-fx-background-color: transparent; -fx-text-fill: #FFF0BF; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+            <Button text="▢   Pembayaran"
+                    prefHeight="58"
+                    maxWidth="Infinity"
+                    alignment="CENTER_LEFT"
+                    style="-fx-background-color: transparent; -fx-text-fill: #FFF0BF; -fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+            <VBox VBox.vgrow="ALWAYS"/>
+
+            <Label text="♙   Alfin Alfaruq"
+                   style="-fx-font-size: 21px; -fx-font-weight: bold; -fx-text-fill: #FFF0BF;"/>
+
+            <Label text="       Administrator"
+                   style="-fx-font-size: 14px; -fx-text-fill: #8C96AA;"/>
+
+        </VBox>
+    </left>
+
+    <!-- KONTEN UTAMA -->
+    <center>
+        <VBox spacing="25"
+              style="-fx-background-color: #FFF0BF;">
+
+            <padding>
+                <Insets top="30" right="33" bottom="35" left="38"/>
+            </padding>
+
+            <!-- BREADCRUMB -->
+            <Label text="⌂  /  Kelola Tamu"
+                   style="-fx-font-size: 15px; -fx-text-fill: #888888;"/>
+
+            <!-- JUDUL DAN PENCARIAN -->
+            <HBox alignment="CENTER_LEFT" spacing="20">
+
+                <VBox spacing="3" HBox.hgrow="ALWAYS">
+                    <Label text="Kelola Tamu"
+                           style="-fx-font-size: 40px; -fx-font-weight: bold; -fx-text-fill: #101B3B;"/>
+
+                    <Label text="Mari melayani dengan integritas, profesionalisme dan sepenuh hati"
+                           style="-fx-font-size: 14px; -fx-text-fill: #888888;"/>
+                </VBox>
+
+                <TextField fx:id="searchField"
+                           promptText="⌕   ketik id tamu..."
+                           prefWidth="225"
+                           prefHeight="50"
+                           style="-fx-background-color: #101B3B; -fx-background-radius: 16; -fx-text-fill: white; -fx-prompt-text-fill: #9BA3B5; -fx-font-size: 15px;"/>
+
+                <Button fx:id="tambahButton"
+                        text="＋ Tambah Tamu"
+                        prefWidth="205"
+                        prefHeight="50"
+                        style="-fx-background-color: #101B3B; -fx-background-radius: 16; -fx-text-fill: #FFF0BF; -fx-font-size: 15px;"/>
+
+            </HBox>
+
+            <!-- TABEL TAMU -->
+            <VBox spacing="0"
+                  VBox.vgrow="ALWAYS"
+                  style="-fx-background-color: #101B3B; -fx-background-radius: 18;">
+
+                <!-- HEADER TABEL -->
+                <HBox alignment="CENTER_LEFT"
+                      spacing="15"
+                      prefHeight="90">
+
+                <padding>
+                    <Insets left="28" right="28"/>
+                </padding>
+                <Label text="Daftar Tamu"
+                           style="-fx-font-size: 25px; -fx-font-weight: bold; -fx-text-fill: #FFF0BF;"
+                           HBox.hgrow="ALWAYS"/>
+                <Region HBox.hgrow="ALWAYS"/>                    
+                    <Button fx:id="editButton"
+                            text="✎  Edit"
+                            prefWidth="175"
+                            prefHeight="40"
+                            style="-fx-background-color: transparent; -fx-border-color: #FFF0BF; -fx-border-radius: 15; -fx-background-radius: 15; -fx-text-fill: #FFF0BF; -fx-font-size: 15px;"/>
+
+                    <Button fx:id="hapusButton"
+                            text="♜  Hapus"
+                            prefWidth="175"
+                            prefHeight="40"
+                            style="-fx-background-color: transparent; -fx-border-color: #FFF0BF; -fx-border-radius: 15; -fx-background-radius: 15; -fx-text-fill: #FFF0BF; -fx-font-size: 15px;"/>
+
+                </HBox>
+
+                <!-- ISI TABEL -->
+                <TableView fx:id="tamuTable"
+                    VBox.vgrow="ALWAYS"
+                    style="-fx-background-color: #101B3B; -fx-background-radius: 0 0 18 18; -fx-control-inner-background: #101B3B; -fx-table-cell-border-color: #D9D9D9; -fx-text-fill: white;">
+
+                <placeholder>
+                <Label text="Belum ada data tamu."
+                       style="-fx-text-fill: #FFF0BF; -fx-font-size: 15px;"/>
+                </placeholder>
+
+                    <columns>
+                        <TableColumn fx:id="idTamuColumn"
+                                     text="ID Tamu"
+                                     prefWidth="245"/>
+
+                        <TableColumn fx:id="namaColumn"
+                                     text="Nama"
+                                     prefWidth="245"/>
+
+                        <TableColumn fx:id="nomorHpColumn"
+                                     text="Nomor HP"
+                                     prefWidth="245"/>
+
+                        <TableColumn fx:id="alamatColumn"
+                                     text="Alamat"
+                                     prefWidth="300"/>
+                    </columns>
+
+                </TableView>
+
+            </VBox>
+            
+        </VBox>
+        
+    </center>
+    
+</BorderPane>

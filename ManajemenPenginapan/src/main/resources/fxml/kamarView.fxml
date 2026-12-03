@@ -1,0 +1,311 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.mycompany.manajemenpenginapan.controller.kamarController"
+            prefWidth="1440.0"
+            prefHeight="900.0"
+            style="-fx-background-color: #FFF0BF;
+                   -fx-font-family: 'Segoe UI';">
+
+    <!-- SIDEBAR -->
+    <left>
+        <VBox prefWidth="360.0"
+              spacing="0.0"
+              style="-fx-background-color: #101B3B;">
+
+            <padding>
+                <Insets top="35" right="12" bottom="25" left="12"/>
+            </padding>
+
+            <!-- LOGO DAN NAMA -->
+            <HBox alignment="CENTER_LEFT" spacing="14">
+
+                <Label text="🚪"
+                       style="-fx-background-color: #FFF0BF;
+                              -fx-text-fill: #101B3B;
+                              -fx-font-size: 35px;
+                              -fx-min-width: 62px;
+                              -fx-min-height: 62px;
+                              -fx-alignment: center;
+                              -fx-background-radius: 14px;"/>
+
+                <VBox spacing="2">
+                    <Label text="Haqau’s Stay"
+                           style="-fx-text-fill: #FFF0BF;
+                                  -fx-font-size: 31px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Label text="ADMINISTRASI PENGINAPAN"
+                           style="-fx-text-fill: #AAB2C2;
+                                  -fx-font-size: 13px;"/>
+                </VBox>
+
+            </HBox>
+
+            <Region prefHeight="24"/>
+
+            <Region prefHeight="3"
+                    style="-fx-background-color: #FFF0BF;"/>
+
+            <Region prefHeight="30"/>
+
+            <Label text="MENU UTAMA"
+                   style="-fx-text-fill: #AAB2C2;
+                          -fx-font-size: 14px;
+                          -fx-font-weight: bold;
+                          -fx-padding: 0 14 18 14;"/>
+
+            <!-- MENU SIDEBAR -->
+            <Button text="▦   Dashboard"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: #FFF0BF;
+                           -fx-font-size: 21px;
+                           -fx-font-weight: bold;
+                           -fx-alignment: CENTER_LEFT;
+                           -fx-padding: 17 20;
+                           -fx-background-radius: 15px;"/>
+
+            <Button text="♙   Pengguna"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: #FFF0BF;
+                           -fx-font-size: 21px;
+                           -fx-font-weight: bold;
+                           -fx-alignment: CENTER_LEFT;
+                           -fx-padding: 17 20;
+                           -fx-background-radius: 15px;"/>
+
+            <!-- MENU AKTIF -->
+            <Button text="▱   Kelola Kamar"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: #FFF0BF;
+                           -fx-text-fill: #263B70;
+                           -fx-font-size: 21px;
+                           -fx-font-weight: bold;
+                           -fx-alignment: CENTER_LEFT;
+                           -fx-padding: 17 20;
+                           -fx-background-radius: 15px;"/>
+
+            <Button text="♧   Kelola Tamu"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: #FFF0BF;
+                           -fx-font-size: 21px;
+                           -fx-font-weight: bold;
+                           -fx-alignment: CENTER_LEFT;
+                           -fx-padding: 17 20;"/>
+
+            <Button text="☷   Reservasi"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: #FFF0BF;
+                           -fx-font-size: 21px;
+                           -fx-font-weight: bold;
+                           -fx-alignment: CENTER_LEFT;
+                           -fx-padding: 17 20;"/>
+
+            <Button text="▣   Pembayaran"
+                    maxWidth="Infinity"
+                    style="-fx-background-color: transparent;
+                           -fx-text-fill: #FFF0BF;
+                           -fx-font-size: 21px;
+                           -fx-font-weight: bold;
+                           -fx-alignment: CENTER_LEFT;
+                           -fx-padding: 17 20;"/>
+
+            <Region VBox.vgrow="ALWAYS"/>
+
+            <!-- PROFIL PENGGUNA LOGIN -->
+            <HBox alignment="CENTER_LEFT" spacing="12">
+
+                <Label text="♙"
+                       style="-fx-background-color: #FFF0BF;
+                              -fx-text-fill: #101B3B;
+                              -fx-font-size: 25px;
+                              -fx-min-width: 56px;
+                              -fx-min-height: 56px;
+                              -fx-background-radius: 50%;
+                              -fx-alignment: center;"/>
+
+                <VBox spacing="1">
+                    <Label text="Administrator"
+                           style="-fx-text-fill: #FFF0BF;
+                                  -fx-font-size: 19px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Label text="Admin"
+                           style="-fx-text-fill: #AAB2C2;
+                                  -fx-font-size: 14px;"/>
+                </VBox>
+
+            </HBox>
+
+        </VBox>
+    </left>
+
+    <!-- BAGIAN KONTEN -->
+    <center>
+        <VBox spacing="0"
+              style="-fx-background-color: #FFF0BF;">
+
+            <padding>
+                <Insets top="28" right="34" bottom="35" left="38"/>
+            </padding>
+
+            <!-- BREADCRUMB -->
+            <HBox alignment="CENTER_LEFT" spacing="10">
+
+                <Label text="⌂"
+                       style="-fx-text-fill: #8A8A7C;
+                              -fx-font-size: 17px;"/>
+
+                <Label text="/  Kelola Kamar"
+                       style="-fx-text-fill: #8A8A7C;
+                              -fx-font-size: 15px;"/>
+
+            </HBox>
+
+            <Region prefHeight="70"/>
+
+            <!-- JUDUL DAN TOMBOL TAMBAH -->
+            <HBox alignment="CENTER_LEFT" spacing="24">
+
+                <VBox spacing="3">
+
+                    <Label text="Kelola Kamar"
+                           style="-fx-text-fill: #263B70;
+                                  -fx-font-size: 39px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Label text="Mari melayani dengan integritas, profesionalisme dan sepenuh hati"
+                           style="-fx-text-fill: #77786F;
+                                  -fx-font-size: 14px;"/>
+
+                </VBox>
+
+                <Region HBox.hgrow="ALWAYS"/>
+
+                <Button text="＋ Tambah Kamar"
+                        prefHeight="50"
+                        style="-fx-background-color: #101B3B;
+                               -fx-text-fill: #FFF0BF;
+                               -fx-font-size: 16px;
+                               -fx-background-radius: 15px;
+                               -fx-padding: 0 22;
+                               -fx-cursor: hand;"/>
+
+            </HBox>
+
+            <Region prefHeight="38"/>
+
+            <!-- KARTU TABEL -->
+            <VBox spacing="0"
+                  VBox.vgrow="ALWAYS"
+                  style="-fx-background-color: #101B3B;
+                         -fx-background-radius: 16px;
+                         -fx-min-height: 480px;">
+
+                <!-- HEADER TABEL -->
+                <HBox alignment="CENTER_LEFT"
+                      spacing="16"
+                      style="-fx-background-color: #101B3B;
+                             -fx-background-radius: 16 16 0 0;
+                             -fx-padding: 22 28 16 28;">
+
+                    <Label text="Daftar Kamar"
+                           style="-fx-text-fill: #FFF0BF;
+                                  -fx-font-size: 29px;
+                                  -fx-font-weight: bold;"/>
+
+                    <Region HBox.hgrow="ALWAYS"/>
+
+                    <Button text="✎  Edit"
+                            prefWidth="138"
+                            style="-fx-background-color: transparent;
+                                   -fx-border-color: #DDE1EA;
+                                   -fx-border-radius: 13px;
+                                   -fx-background-radius: 13px;
+                                   -fx-text-fill: #DDE1EA;
+                                   -fx-font-size: 15px;
+                                   -fx-padding: 8 25;
+                                   -fx-cursor: hand;"/>
+
+                    <Button text="▤  Hapus"
+                            prefWidth="138"
+                            style="-fx-background-color: transparent;
+                                   -fx-border-color: #DDE1EA;
+                                   -fx-border-radius: 13px;
+                                   -fx-background-radius: 13px;
+                                   -fx-text-fill: #DDE1EA;
+                                   -fx-font-size: 15px;
+                                   -fx-padding: 8 25;
+                                   -fx-cursor: hand;"/>
+
+                </HBox>
+
+                <!-- TABEL KAMAR -->
+                <TableView fx:id="kamarTable"
+                    VBox.vgrow="ALWAYS"
+                    style="-fx-background-color: #101B3B;
+                        -fx-control-inner-background: #101B3B;
+                        -fx-table-cell-border-color: #DDE1EA;
+                        -fx-padding: 0;">
+
+                    <columns>
+
+                        <TableColumn fx:id="idColumn"
+                                     text="ID Kamar"
+                                     prefWidth="130"/>
+
+                        <TableColumn fx:id="nomorKamarColumn"
+                                     text="Nomor Kamar"
+                                     prefWidth="155"/>
+
+                        <TableColumn fx:id="tipeKamarColumn"
+                                     text="Tipe Kamar"
+                                     prefWidth="150"/>
+
+                        <TableColumn fx:id="kapasitasColumn"
+                                     text="Kapasitas"
+                                     prefWidth="130"/>
+
+                        <TableColumn fx:id="tipeBedColumn"
+                                     text="Tipe bed"
+                                     prefWidth="130"/>
+
+                        <TableColumn fx:id="fasilitasColumn"
+                                     text="Fasilitas"
+                                     prefWidth="190"/>
+
+                        <TableColumn fx:id="statusColumn"
+                                     text="Status Kamar"
+                                     prefWidth="150"/>
+
+                    </columns>
+
+                    <placeholder>
+                        <Label text="Belum ada data kamar."
+                               style="-fx-text-fill: #AAB2C2;
+                                      -fx-font-size: 15px;"/>
+                    </placeholder>
+
+                </TableView>
+
+            </VBox>
+
+        </VBox>
+    </center>
+
+</BorderPane>

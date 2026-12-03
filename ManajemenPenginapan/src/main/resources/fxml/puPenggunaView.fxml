@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      prefWidth="520"
+      spacing="15"
+      style="-fx-background-color: #FFF8E3;
+             -fx-background-radius: 18px;">
+
+    <padding>
+        <Insets top="28" right="32" bottom="28" left="32"/>
+    </padding>
+
+    <Label text="Tambah Pengguna"
+           style="-fx-text-fill: #263B70;
+                  -fx-font-size: 27px;
+                  -fx-font-weight: bold;"/>
+
+    <Label text="Isi informasi pengguna pada form berikut."
+           style="-fx-text-fill: #77786F;
+                  -fx-font-size: 14px;"/>
+
+    <!-- ID PENGGUNA -->
+    <VBox spacing="6">
+        <Label text="ID Pengguna"
+               style="-fx-text-fill: #263B70;
+                      -fx-font-size: 14px;
+                      -fx-font-weight: bold;"/>
+
+        <TextField fx:id="idField"
+                   promptText="ID dibuat otomatis"
+                   editable="false"
+                   style="-fx-background-color: white;
+                          -fx-border-color: #D7D3C4;
+                          -fx-border-radius: 9px;
+                          -fx-background-radius: 9px;
+                          -fx-padding: 11px;"/>
+    </VBox>
+
+    <!-- NAMA -->
+    <VBox spacing="6">
+        <Label text="Nama"
+               style="-fx-text-fill: #263B70;
+                      -fx-font-size: 14px;
+                      -fx-font-weight: bold;"/>
+
+        <TextField fx:id="namaField"
+                   promptText="Masukkan nama lengkap"
+                   style="-fx-background-color: white;
+                          -fx-border-color: #D7D3C4;
+                          -fx-border-radius: 9px;
+                          -fx-background-radius: 9px;
+                          -fx-padding: 11px;"/>
+    </VBox>
+
+    <!-- USERNAME -->
+    <VBox spacing="6">
+        <Label text="Username"
+               style="-fx-text-fill: #263B70;
+                      -fx-font-size: 14px;
+                      -fx-font-weight: bold;"/>
+
+        <TextField fx:id="usernameField"
+                   promptText="Masukkan username"
+                   style="-fx-background-color: white;
+                          -fx-border-color: #D7D3C4;
+                          -fx-border-radius: 9px;
+                          -fx-background-radius: 9px;
+                          -fx-padding: 11px;"/>
+    </VBox>
+
+    <!-- PASSWORD -->
+    <VBox spacing="6">
+        <Label text="Password"
+               style="-fx-text-fill: #263B70;
+                      -fx-font-size: 14px;
+                      -fx-font-weight: bold;"/>
+
+        <PasswordField fx:id="passwordField"
+                       promptText="Masukkan password"
+                       style="-fx-background-color: white;
+                              -fx-border-color: #D7D3C4;
+                              -fx-border-radius: 9px;
+                              -fx-background-radius: 9px;
+                              -fx-padding: 11px;"/>
+    </VBox>
+
+    <!-- JABATAN -->
+    <VBox spacing="6">
+        <Label text="Jabatan"
+               style="-fx-text-fill: #263B70;
+                      -fx-font-size: 14px;
+                      -fx-font-weight: bold;"/>
+
+        <TextField fx:id="jabatanField"
+                   promptText="Contoh: Resepsionis"
+                   style="-fx-background-color: white;
+                          -fx-border-color: #D7D3C4;
+                          -fx-border-radius: 9px;
+                          -fx-background-radius: 9px;
+                          -fx-padding: 11px;"/>
+    </VBox>
+
+    <!-- TOMBOL -->
+    <HBox alignment="CENTER_RIGHT" spacing="12">
+
+        <Button text="Batal"
+                style="-fx-background-color: transparent;
+                       -fx-border-color: #263B70;
+                       -fx-border-radius: 10px;
+                       -fx-background-radius: 10px;
+                       -fx-text-fill: #263B70;
+                       -fx-padding: 10 22;
+                       -fx-cursor: hand;"/>
+
+        <Button text="Simpan"
+                style="-fx-background-color: #101B3B;
+                       -fx-background-radius: 10px;
+                       -fx-text-fill: #FFF0BF;
+                       -fx-padding: 10 22;
+                       -fx-cursor: hand;"/>
+
+    </HBox>
+
+</VBox>
